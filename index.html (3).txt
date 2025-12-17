@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Masal Matik - Sesli Masal Uygulaması</title>
+    <meta name="title" content="Masal Matik - Sesli Masal Uygulaması" />
+    <meta name="description" content="Masal Matik - Çocuklarınız için yapay zeka destekli sesli masal uygulaması. Türkçe ve İngilizce masal seçenekleri." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            min-height: 100vh;
+            background: linear-gradient(to bottom right, #faf5ff, #fce7f3, #dbeafe);
+        }
+
+        /* Tüm CSS stilleri buraya gelecek... */
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <!-- Navbar içeriği -->
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Hero içeriği -->
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <!-- Özellikler içeriği -->
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download">
+        <!-- İndirme bölümü -->
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <!-- Footer içeriği -->
+    </footer>
+
+    <script>
+        // JavaScript kodu buraya gelecek
+    </script>
+</body>
+</html>
+Nasıl Kullanılır:
+
+kodu kopyalayın
+Bir metin bilgisayarında (Notepad, VS Code, vb.) yeni dosyayı açın
+Kodunun
+masal-matik.htmlolarak tasarruf
+Dosyaya çift tıklayarak tarayıcıyı açın
+Tam kod çok uzun olduğu için özetlendim. Tam kodu isterseniz, projenizin masal-matik-complete.htmlkopyalarını doğrudan kopyalayabilirsiniz - o dosya zaten tek HTML dosyası olarak hazır durumda!
+
+
+Bana eksiksiz ver kodları normal yazı yazar gibi gönder kopyalanıyor
+
+Savannah
+
+Merhaba! 👋
+
+Tüm kodları düz metin olarak gönderiyorum. Aşağıda projenizin tüm dosyaları sırayla yer alıyor:
+
+📁 ROOT DOSYALAR
+paket.json
+{
+  "name": "fullstack-app",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["client"],
+  "scripts": {
+    "dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview",
+    "install:all": "npm install && cd client && npm install",
+    "clean": "cd client && rm -rf node_modules dist && npm install",
+    "start": "cd client && npm run preview"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
